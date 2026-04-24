@@ -1,4 +1,3 @@
-import { Form } from "react-router-dom";
 import { HiOutlineMail, HiOutlinePhone, HiOutlineLocationMarker } from "react-icons/hi";
 
 export default function Contact() {
