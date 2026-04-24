@@ -16,7 +16,6 @@ import { LuClock4 } from "react-icons/lu";
 import { HiOutlineLightBulb } from "react-icons/hi";
 import { RiArrowLeftSLine } from "react-icons/ri";
 import type { Job } from "../server";
-import Badge from "../components/Badge";
 import { useLayoutEffect } from "react";
 
 export function loader({ params }: { params: any, request: Request }) {             

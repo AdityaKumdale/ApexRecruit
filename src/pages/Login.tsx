@@ -1,8 +1,6 @@
-import React from "react"
 import {
     useLoaderData,
     useNavigation,
-    useNavigate ,
     Form,
     redirect,
     useActionData,
@@ -58,7 +56,7 @@ export default function Login() {
             
                 <div className="flex flex-col items-center mb-8">
                  
-                    <img src ="/images/logosm.svg" alt="ApexRecruit" className="h-10 mb-4 object-contain" />
+                    <img src="/images/logo.png" alt="ApexRecruit" className="h-20 mb-4 object-contain" />
                     
                     <h1 className="text-2xl font-medium text-gray-900">Log in</h1>
                     <p className="text-sm text-gray-500 mt-2 text-center">

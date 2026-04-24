@@ -1,5 +1,3 @@
-import { Link, useNavigate } from "react-router-dom"
-import Badge from "../components/Badge"
 import { FaCalendarAlt, FaArrowRight } from 'react-icons/fa';
 import { HiOutlineUsers, HiOutlineBriefcase, HiOutlineBuildingOffice2 } from 'react-icons/hi2';
 import { RiUserSearchLine } from 'react-icons/ri';

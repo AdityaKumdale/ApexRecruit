@@ -18,6 +18,12 @@ import { redirect } from 'react-router-dom'
 import "./server"
 import { StrictMode } from 'react';
 
+import About from './pages/About'
+import Contact from './pages/Contact'
+import PostJob from './pages/PostJob'
+import Signup from './pages/Signup'
+import Profile from './pages/Profile'
+
   const router = createBrowserRouter(createRoutesFromElements(
     <Route path='/' element={<MainLayout/>}>
       
@@ -55,6 +61,12 @@ import { StrictMode } from 'react';
       action={loginAction}
       errorElement={<ErrorBoundary />}
       />
+      
+      <Route path='signup' element={<Signup />} errorElement={<ErrorBoundary />} />
+      <Route path='about' element={<About />} errorElement={<ErrorBoundary />} />
+      <Route path='contact' element={<Contact />} errorElement={<ErrorBoundary />} />
+      <Route path='post-job' element={<PostJob />} errorElement={<ErrorBoundary />} />
+      <Route path='profile' element={<Profile />} errorElement={<ErrorBoundary />} />
 
       <Route path="*" element={<NotFound />} />
 

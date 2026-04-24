@@ -3,8 +3,6 @@
 import React, { useLayoutEffect } from 'react';
 import { useSearchParams, Link, Await } from 'react-router-dom';
 import type { Job } from '../server';
-import { useRef } from 'react';
-
 
 interface TabsProps {
     liveJobsPromise: Promise<Job[]>;

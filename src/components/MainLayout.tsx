@@ -218,8 +218,6 @@ import { FiMenu } from 'react-icons/fi';
 import { IoMdClose } from 'react-icons/io';
 
 
-const logo = "/images/logosm.svg"; 
-
 export default function MainLayout() {
     const [isLoggedIn, setIsLoggedIn] = useState(false);
     const [userName, setUserName] = useState("");
@@ -320,10 +318,13 @@ export default function MainLayout() {
                             <Link 
                                 to={isLoggedIn ? "/jobs" : "/"} 
                                 onClick={handleResetScroll}
-                                className="flex items-center gap-1 text-2xl sm:text-3xl font-black italic tracking-tighter"
+                                className="flex items-center gap-3 text-2xl sm:text-3xl font-black italic tracking-tighter"
                             >
-                                <span className="text-red-600">APEX</span>
-                                <span className="text-orange-500">RECRUIT</span>
+                                <img src="/images/logo.png" alt="ApexRecruit" className="h-12 w-auto object-contain" />
+                                <div>
+                                    <span className="text-red-600">APEX</span>
+                                    <span className="text-orange-500">RECRUIT</span>
+                                </div>
                             </Link>
 
                             {!isLoggedIn && (
@@ -481,7 +482,13 @@ export default function MainLayout() {
                             </div>
                             
                             <div className="flex flex-col items-center gap-6 mt-10">
-                                <img src={logo} alt="ApexRecruit" className="h-10 mb-8 object-contain" />
+                                <div className="flex flex-col items-center gap-3 mb-8">
+                                    <img src="/images/logo.png" alt="ApexRecruit" className="h-16 w-auto object-contain" />
+                                    <div className="flex items-center gap-1 text-3xl font-black italic tracking-tighter">
+                                        <span className="text-red-600">APEX</span>
+                                        <span className="text-orange-500">RECRUIT</span>
+                                    </div>
+                                </div>
                                 <nav className="flex flex-col items-center text-xl font-bold gap-8">
                                     <Link to="/" className="text-gray-800 hover:text-orange-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>Home</Link>
                                     <Link to="/jobs" className="text-gray-800 hover:text-orange-600 transition-colors" onClick={() => setIsMobileMenuOpen(false)}>Search Jobs</Link>

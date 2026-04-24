@@ -8,8 +8,6 @@ import { RxCross2 } from "react-icons/rx";
 import { useState } from "react"
 import Tabs from "../components/Tab"
 import { getAppliedJobs } from "../api"
-import { useLayoutEffect } from "react"
-import { useNavigation } from "react-router-dom"
 
 
 

@@ -1,5 +1,4 @@
 import type { IconType } from "react-icons";
-import React from 'react';
 
 // type BadgeProps = {
 //     title:string,
